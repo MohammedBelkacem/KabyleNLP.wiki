@@ -1,0 +1,1 @@
+Asenfaṛ-agi d win ara d-yawin tasleḍt n yiḍrisen n teqbaylit ɣef wayen icudden ar ucraḍ asnalɣan aseddasan neɣ ayen iwumi neqqaṛ s teglizit: Part Of Speech Tagging neɣ s tefṛansist: Etiquetage morphosyntaxique.
